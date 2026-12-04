@@ -1,10 +1,9 @@
 package com.labs.lab9_1;
 
-// узел дерева
 public class Node {
     int key;
-    Node left;   // слева все ключи меньше
-    Node right;  // справа все ключи больше
+    Node left;
+    Node right;
 
     public Node(int key) {
         this.key = key;
